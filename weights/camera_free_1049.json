@@ -1,0 +1,10 @@
+{
+  "name": "T/free",
+  "seed": 1049,
+  "halo": 66,
+  "torch_version": "2.14.1+cu130",
+  "input": "Float32 [1,4,H,W] RGGB scalar DN in 0/45/90/135 order. Even H,W >=8.",
+  "output": "Unclipped float32 [1,12,2H,2W] BGR per analyzer. Camera point DEM only, no SR.",
+  "graph_sha256": "bb9898d60c361d583e90a7683e5a324465f23bba21570442890da6da80bd223c",
+  "bytes": 6168023
+}
