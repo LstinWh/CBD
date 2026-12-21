@@ -1,0 +1,10 @@
+{
+  "name": "T/free",
+  "seed": 1049,
+  "halo": 66,
+  "torch_version": "2.14.1+cu130",
+  "input": "Float32 [1,4,H,W] integer RGGB codes in [0,255], 0/45/90/135. Even H,W >=8.",
+  "output": "Unclipped float32 [1,12,2H,2W] BGR per analyzer. Simulated DEM only, no SR.",
+  "graph_sha256": "f3382d11940eefacacecb91048e34ba16c24a2206157b67e7a2fd9a71f46616b",
+  "bytes": 6184201
+}
